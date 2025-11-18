@@ -99,10 +99,6 @@ SUM = 1000 (8)
 - Understanding carry logic  
 - Testing hardware on DE1-SoC  
 
----
-
-##  Contact  
-Feel free to explore the repo or suggest improvements!
 
 
 
